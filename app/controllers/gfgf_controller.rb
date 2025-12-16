@@ -1,0 +1,2 @@
+class GfgfController < ApplicationController
+end

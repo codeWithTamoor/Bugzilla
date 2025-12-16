@@ -22,7 +22,7 @@ puts "Manager created: #{manager.email}"
 
 # Create Developers
 developers = []
-3.times do |i|
+.times do |i|
   developers << User.create!(
     name: "Developer #{i + 1}",
     email: "developer#{i + 1}@example.com",

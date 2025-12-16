@@ -1,4 +1,7 @@
 Rails.application.routes.draw do
+  get "abc/index"
+  get "abc/show"
+  get "books/index"
   devise_for :users, controllers: {
     registrations: 'users/registrations'
   }

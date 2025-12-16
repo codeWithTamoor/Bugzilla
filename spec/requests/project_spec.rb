@@ -17,6 +17,7 @@ RSpec.describe 'Projects', type: :request do
     sign_in_user(manager)
     developer.projects << own_project
   end
+
   describe '#index' do
     it 'shows only projects accessible to the signed-in manager' do
       get projects_path
@@ -99,7 +100,6 @@ end
 
       it 'denies access' do
         get edit_project_path(own_project)
-
         expect(response).to have_http_status(:forbidden).or have_http_status(:redirect)
       end
     end
